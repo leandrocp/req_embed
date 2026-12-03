@@ -1,5 +1,27 @@
 [
     {
+        "provider_name": "11+",
+        "provider_url": "https://11plus.co/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://11plus.co/posts/*",
+                    "https://11plus.co/fan-arena/*",
+                    "https://11plus.co/rules/*",
+                    "https://11plus.co/notices/*",
+                    "https://11plus.co/embed/posts/*",
+                    "https://www.11plus.co/posts/*",
+                    "https://www.11plus.co/fan-arena/*",
+                    "https://www.11plus.co/rules/*",
+                    "https://www.11plus.co/notices/*",
+                    "https://www.11plus.co/embed/posts/*"
+                ],
+                "url": "https://11plus.co/oembed",
+                "discovery": true
+            }
+        ]
+    },
+    {
         "provider_name": "1mind",
         "provider_url": "https://1mind.com",
         "endpoints": [
@@ -134,6 +156,23 @@
                 ],
                 "url": "https://openapi.afreecatv.com/oembed/embedinfo",
                 "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "AIStockRadars",
+        "provider_url": "https://www.aistockradars.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://www.aistockradars.com/company/*",
+                    "https://aistockradars.com/company/*"
+                ],
+                "url": "https://www.aistockradars.com/api/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
             }
         ]
     },
@@ -310,6 +349,22 @@
                     "https://*.assemblrworld.com/Creation/*"
                 ],
                 "url": "https://studio.assemblrworld.com/api/oembed",
+                "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "AssistLoop",
+        "provider_url": "https://assistloop.ai",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://assistloop.ai/embed/canva/*"
+                ],
+                "url": "https://assistloop.ai/api/oembed",
+                "formats": [
+                    "json"
+                ],
                 "discovery": true
             }
         ]
@@ -518,23 +573,6 @@
                     "http://beta.quellensuche.de/*"
                 ],
                 "url": "http://beta.quellensuche.de/api/oembed",
-                "discovery": true,
-                "formats": [
-                    "json"
-                ]
-            }
-        ]
-    },
-    {
-        "provider_name": "biqapp",
-        "provider_url": "https://biqapp.net/",
-        "endpoints": [
-            {
-                "schemes": [
-                    "https://biqapp.net/f/*",
-                    "https://www.biqapp.net/f/*"
-                ],
-                "url": "https://biqapp.net/api/oembed",
                 "discovery": true,
                 "formats": [
                     "json"
@@ -802,6 +840,24 @@
         ]
     },
     {
+        "provider_name": "Canvastera",
+        "provider_url": "https://canvastera.com",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://canvastera.com/s/*",
+                    "https://www.canvastera.com/s/*"
+                ],
+                "url": "https://canvastera.com/oembed",
+                "discovery": true,
+                "formats": [
+                    "json",
+                    "xml"
+                ]
+            }
+        ]
+    },
+    {
         "provider_name": "Carbon",
         "provider_url": "https://carbon.music/",
         "endpoints": [
@@ -830,6 +886,23 @@
                 ],
                 "url": "https://carbonvoice.app/api/oembed",
                 "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "Cassetta",
+        "provider_url": "https://www.cassetta.fm",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://www.cassetta.fm/post/*",
+                    "https://cassetta.fm/post/*"
+                ],
+                "url": "https://www.cassetta.fm/api/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
             }
         ]
     },
@@ -1664,6 +1737,19 @@
         ]
     },
     {
+        "provider_name": "Faxo",
+        "provider_url": "https://faxo.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://faxo.com/*"
+                ],
+                "url": "https://faxo.com/oembed",
+                "discovery": true
+            }
+        ]
+    },
+    {
         "provider_name": "FazenHaus",
         "provider_url": "https://haus.fazen.co/",
         "endpoints": [
@@ -1769,6 +1855,19 @@
                     "http://*.*.flickr.com/*/*"
                 ],
                 "url": "https://www.flickr.com/services/oembed/",
+                "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "FlipbookMaker",
+        "provider_url": "https://flipbookmaker.co",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://flipbookmaker.co/v/*"
+                ],
+                "url": "https://flipbookmaker.co/oembed",
                 "discovery": true
             }
         ]
@@ -1948,6 +2047,20 @@
                     "json",
                     "xml"
                 ]
+            }
+        ]
+    },
+    {
+        "provider_name": "FullScreenCountdown",
+        "provider_url": "https://fullscreencountdown.com",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://fullscreencountdown.com/*",
+                    "https://www.fullscreencountdown.com/*"
+                ],
+                "url": "https://fullscreencountdown.com/oembed",
+                "discovery": true
             }
         ]
     },
@@ -2373,12 +2486,16 @@
     },
     {
         "provider_name": "Ignite",
-        "provider_url": "https://ignite.video/",
+        "provider_url": "https://www.ignite.video/",
         "endpoints": [
             {
                 "schemes": [
                     "https://*.videocdn.net/player/*",
-                    "https://*.euvideocdn.com/player/*"
+                    "https://*.videocdn.net/watch/video/*",
+                    "https://*.videocdn.net/watch/live/*",
+                    "https://*.euvideocdn.com/player/*",
+                    "https://*.euvideocdn.com/watch/video/*",
+                    "https://*.euvideocdn.com/watch/live/*"
                 ],
                 "url": "https://app.ignitevideo.cloud/api/oembed",
                 "discovery": true
@@ -2391,7 +2508,11 @@
         "endpoints": [
             {
                 "schemes": [
-                    "https://www.iheart.com/podcast/*/*"
+                    "https://www.iheart.com/podcast/*",
+                    "https://www.iheart.com/live/*",
+                    "https://www.iheart.com/artist/*",
+                    "https://www.iheart.com/playlist/*",
+                    "https://www.iheart.com/favorites/*"
                 ],
                 "url": "https://www.iheart.com/oembed",
                 "discovery": true
@@ -2848,6 +2969,23 @@
         ]
     },
     {
+        "provider_name": "lepoly",
+        "provider_url": "https://lepoly.com",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://lepoly.com/*/assets/*",
+                    "https://lepoly.com/s/*"
+                ],
+                "url": "https://lepoly.com/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
+            }
+        ]
+    },
+    {
         "provider_name": "Lille.Pod",
         "provider_url": "https://pod.univ-lille.fr/",
         "endpoints": [
@@ -2918,6 +3056,24 @@
                 "formats": [
                     "json",
                     "xml"
+                ],
+                "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "Long Play",
+        "provider_url": "https://longplayplatform.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://longplayplatform.com/browse/*",
+                    "https://longplayplatform.com/embed/*",
+                    "https://longplayplatform.com/u/*/c/*"
+                ],
+                "url": "https://longplayplatform.com/oembed",
+                "formats": [
+                    "json"
                 ],
                 "discovery": true
             }
@@ -3206,6 +3362,22 @@
         ]
     },
     {
+        "provider_name": "Moob",
+        "provider_url": "https://moob.app",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://moob.app/p/*"
+                ],
+                "url": "https://moob.app/api/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
+            }
+        ]
+    },
+    {
         "provider_name": "Music Box Maniacs",
         "provider_url": "https://musicboxmaniacs.com/",
         "endpoints": [
@@ -3245,23 +3417,6 @@
                 "url": "https://api.mysqlexplain.com/v2/oembed.json",
                 "formats": [
                     "json"
-                ],
-                "discovery": true
-            }
-        ]
-    },
-    {
-        "provider_name": "Namchey",
-        "provider_url": "https://namchey.com",
-        "endpoints": [
-            {
-                "schemes": [
-                    "https://namchey.com/embeds/*"
-                ],
-                "url": "https://namchey.com/api/oembed",
-                "formats": [
-                    "json",
-                    "xml"
                 ],
                 "discovery": true
             }
@@ -3411,6 +3566,23 @@
                     "https://*.neetorecord.com/watch/*"
                 ],
                 "url": "https://api.neetorecord.com/api/v1/oembed"
+            }
+        ]
+    },
+    {
+        "provider_name": "Netforge.ai",
+        "provider_url": "https://netforge.ai",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://netforge.ai/b/*",
+                    "https://www.netforge.ai/b/*"
+                ],
+                "url": "https://netforge.ai/oembed",
+                "formats": [
+                    "json"
+                ],
+                "discovery": true
             }
         ]
     },
@@ -4582,6 +4754,22 @@
         ]
     },
     {
+        "provider_name": "SMOL",
+        "provider_url": "https://smol.xyz/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://smol.xyz/*"
+                ],
+                "url": "https://smol.xyz/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
+            }
+        ]
+    },
+    {
         "provider_name": "Smrthi",
         "provider_url": "https://www.smrthi.com",
         "endpoints": [
@@ -4607,6 +4795,23 @@
                 ],
                 "url": "https://api.smugmug.com/services/oembed/",
                 "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "SocialCast",
+        "provider_url": "https://socialcast.se/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://*.socialcast.se/b/*",
+                    "https://*.socialcast.se/embed/*"
+                ],
+                "url": "https://api.socialcast.se/v2/public/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
             }
         ]
     },
@@ -4838,7 +5043,7 @@
                 "schemes": [
                     "https://streetartcities.com/markers/*"
                 ],
-                "url": "https://oembed.streetartcities.com/oembed"
+                "url": "https://streetartcities.com/oembed"
             }
         ]
     },
@@ -5002,10 +5207,12 @@
     },
     {
         "provider_name": "Tella",
-        "provider_url": "https://www.tella.tv/",
+        "provider_url": "https://www.tella.com/",
         "endpoints": [
             {
                 "schemes": [
+                    "https://www.tella.com/video/*",
+                    "https://tella.com/video/*",
                     "https://www.tella.tv/video/*",
                     "https://tella.video/*"
                 ],
@@ -5086,6 +5293,29 @@
                 ],
                 "url": "https://theysaidso.com/extensions/oembed/",
                 "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "Threads",
+        "provider_url": "https://www.threads.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://www.threads.com/*/post/*",
+                    "https://threads.com/*/post/*",
+                    "https://www.threads.com/t/*",
+                    "https://threads.com/t/*",
+                    "https://www.threads.net/*/post/*",
+                    "https://threads.net/*/post/*",
+                    "https://www.threads.net/t/*",
+                    "https://threads.net/t/*"
+                ],
+                "url": "https://graph.threads.com/v1.0/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
             }
         ]
     },
@@ -5286,7 +5516,8 @@
         "endpoints": [
             {
                 "schemes": [
-                    "https://*.tumblr.com/post/*"
+                    "https://*.tumblr.com/post/*",
+                    "https://www.tumblr.com/*"
                 ],
                 "url": "https://www.tumblr.com/oembed/1.0"
             }
@@ -5874,6 +6105,25 @@
                 "formats": [
                     "json",
                     "xml"
+                ]
+            }
+        ]
+    },
+    {
+        "provider_name": "WIMSTA",
+        "provider_url": "https://wimsta.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://wimsta.com/*-calculator/",
+                    "https://wimsta.com/*-formula/",
+                    "https://wimsta.com/220-minus-age/",
+                    "https://wimsta.com/max-heart-rate-women/",
+                    "https://wimsta.com/embed/*/"
+                ],
+                "url": "https://wimsta.com/oembed",
+                "formats": [
+                    "json"
                 ]
             }
         ]
