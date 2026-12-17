@@ -2,9 +2,17 @@
 
 ## Unreleased
 
+## [0.3.15](https://github.com/leandrocp/req_embed/compare/v0.3.14...v0.3.15) (2026-12-17)
+
 ### Fixed
 
 - Pin the Just installer to a versioned release to prevent workflow lockfile verification failures.
+
+### Features
+
+- Update providers: Programmingly.dev in [\#121](https://github.com/leandrocp/req_embed/pull/121)
+- Update providers: Fomr, GenToon, HDRSHOW, Instagram, Laude, LeagueMakerApp, Livid, PicJury, Podcast Pizza, frequencing, theprototype.app in [\#133](https://github.com/leandrocp/req_embed/pull/133)
+- Update providers: 11+, AIStockRadars, Artnap, AssistLoop, Canvastera, Cassetta, Faxo, FlipbookMaker, FullScreenCountdown, Ignite, Long Play, Moob, Namchey, Netforge.ai, NinjaScore, SMOL, SocialCast, Street Art Cities, Tella, Threads, Tumblr, WIMSTA, biqapp, iHeartRadio, lepoly, mado in [\#148](https://github.com/leandrocp/req_embed/pull/148)
 
 ## [0.3.14](https://github.com/leandrocp/req_embed/compare/v0.3.13...v0.3.14) (2026-10-26)
 
