@@ -213,6 +213,7 @@
         "endpoints": [
             {
                 "schemes": [
+                    "https://amcharts.page/*/*",
                     "https://chart.amcharts.com/*/*"
                 ],
                 "url": "https://live.amcharts.com/api/oembed",
@@ -1120,6 +1121,19 @@
         ]
     },
     {
+        "provider_name": "Codebender",
+        "provider_url": "https://codebender.cc",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://codebender.cc/project*"
+                ],
+                "url": "https://codebender.cc/oembed",
+                "discovery": true
+            }
+        ]
+    },
+    {
         "provider_name": "CodeHS",
         "provider_url": "http://www.codehs.com",
         "endpoints": [
@@ -1623,6 +1637,50 @@
                 ],
                 "url": "https://embedery.com/api/oembed",
                 "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "eSh\u00ebndet\u00ebsia",
+        "provider_url": "https://eshendetesia.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://eshendetesia.com/businesses/*",
+                    "https://eshendetesia.com/posts/*",
+                    "https://eshendetesia.com/doctor/*",
+                    "https://eshendetesia.com/events/*",
+                    "https://eshendetesia.com/jobs/*",
+                    "https://eshendetesia.com/commerce/product/*",
+                    "https://eshendetesia.com/commerce/classified/*",
+                    "https://eshendetesia.com/services/modules/*",
+                    "https://eshendetesia.com/s/*"
+                ],
+                "url": "https://eshendetesia.com/api/v1/seo/oembed",
+                "discovery": true,
+                "formats": [
+                    "json",
+                    "xml"
+                ]
+            },
+            {
+                "schemes": [
+                    "https://e-shendetesia.com/businesses/*",
+                    "https://e-shendetesia.com/posts/*",
+                    "https://e-shendetesia.com/doctor/*",
+                    "https://e-shendetesia.com/events/*",
+                    "https://e-shendetesia.com/jobs/*",
+                    "https://e-shendetesia.com/commerce/product/*",
+                    "https://e-shendetesia.com/commerce/classified/*",
+                    "https://e-shendetesia.com/services/modules/*",
+                    "https://e-shendetesia.com/s/*"
+                ],
+                "url": "https://e-shendetesia.com/api/v1/seo/oembed",
+                "discovery": true,
+                "formats": [
+                    "json",
+                    "xml"
+                ]
             }
         ]
     },
@@ -3769,6 +3827,23 @@
         ]
     },
     {
+        "provider_name": "OffsetMap",
+        "provider_url": "https://offsetmap.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://offsetmap.com/embed/chart*",
+                    "https://offsetmap.com/embed/map*"
+                ],
+                "url": "https://offsetmap.com/oembed",
+                "formats": [
+                    "json"
+                ],
+                "discovery": true
+            }
+        ]
+    },
+    {
         "provider_name": "Omniscope",
         "provider_url": "https://omniscope.me/",
         "endpoints": [
@@ -3866,6 +3941,19 @@
                     "https://outplayed.tv/media/*"
                 ],
                 "url": "https://outplayed.tv/oembed",
+                "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "Outset",
+        "provider_url": "https://outset-vtt.gg",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://outset-vtt.gg/compendium/srd-5.2/*"
+                ],
+                "url": "https://outset-vtt.gg/api/public/oembed",
                 "discovery": true
             }
         ]
@@ -4272,6 +4360,21 @@
         ]
     },
     {
+        "provider_name": "Record.so",
+        "provider_url": "https://record.so/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://record.so/r/*",
+                    "https://record.so/embed/*",
+                    "https://record.so/p/*"
+                ],
+                "url": "https://api.record.so/oembed",
+                "discovery": true
+            }
+        ]
+    },
+    {
         "provider_name": "Reddit",
         "provider_url": "https://reddit.com/",
         "endpoints": [
@@ -4316,6 +4419,22 @@
                 ],
                 "url": "http://publisher.releasewire.com/oembed/",
                 "discovery": true
+            }
+        ]
+    },
+    {
+        "provider_name": "Rendermate",
+        "provider_url": "https://rendermate.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://rendermate.com/link/*"
+                ],
+                "url": "https://rendermate.com/oembed",
+                "discovery": true,
+                "formats": [
+                    "json"
+                ]
             }
         ]
     },
@@ -5056,6 +5175,19 @@
                     "json",
                     "xml"
                 ]
+            }
+        ]
+    },
+    {
+        "provider_name": "StrawPoll",
+        "provider_url": "https://strawpoll.com/",
+        "endpoints": [
+            {
+                "schemes": [
+                    "https://strawpoll.com/*"
+                ],
+                "url": "https://strawpoll.com/api/oembed",
+                "discovery": true
             }
         ]
     },
