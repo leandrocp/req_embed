@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.3.16](https://github.com/leandrocp/req_embed/compare/v0.3.15...v0.3.16) (2026-12-31)
+
+### Features
+
+- Update providers: Codebender, OffsetMap, Outset, Record.so, Rendermate, StrawPoll, amCharts, eShëndetësia in [\#153](https://github.com/leandrocp/req_embed/pull/153)
+
 ## [0.3.15](https://github.com/leandrocp/req_embed/compare/v0.3.14...v0.3.15) (2026-12-17)
 
 ### Fixed
